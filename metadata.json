@@ -1,0 +1,6 @@
+{
+  "name": "Hero Kids - Mestre de Aventuras",
+  "description": "Assistente de preparação digital e condução presencial para o sistema de RPG Hero Kids (Justin Halliday). Fichas de combate d6 oficiais, monstros em grade, cartões recortáveis e Kit do Mestre para impressão A4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
